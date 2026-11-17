@@ -18,7 +18,7 @@
 App 里填这个地址作为源仓库：
 
 ```
-https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main/index.json
+https://cdn.jsdelivr.net/gh/xwll723/venera-configs@main/index.json
 ```
 
 **方式二：单独导入**
