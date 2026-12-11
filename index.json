@@ -3,28 +3,28 @@
         "name": "包子漫畫",
         "fileName": "bzmgcn.js",
         "key": "bzmgcn",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "url": "https://ghproxy.xwll723825.workers.dev/venera-configs/bzmgcn.js?k=rSzL3tDKzIubvCOrXewmhlTuw4nC"
     },
     {
         "name": "G站漫畫",
         "fileName": "godamh.js",
         "key": "godamh",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "url": "https://ghproxy.xwll723825.workers.dev/venera-configs/godamh.js?k=rSzL3tDKzIubvCOrXewmhlTuw4nC"
     },
     {
         "name": "嬉皮漫畫",
         "fileName": "hipmh.js",
         "key": "hipmh",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "url": "https://ghproxy.xwll723825.workers.dev/venera-configs/hipmh.js?k=rSzL3tDKzIubvCOrXewmhlTuw4nC"
     },
     {
         "name": "拷贝漫画",
         "fileName": "mangacopy.js",
         "key": "mangacopy",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "url": "https://ghproxy.xwll723825.workers.dev/venera-configs/mangacopy.js?k=rSzL3tDKzIubvCOrXewmhlTuw4nC"
     }
 ]

@@ -318,10 +318,9 @@ function bzNextPageHref(html) {
 class BzmgcnSource extends ComicSource {
     name = '包子漫畫'
     key = 'bzmgcn'
-    version = '1.0.0'
+    version = '1.0.1'
     minAppVersion = '1.0.0'
-    // 換成你自己的倉庫地址
-    url = 'https://cdn.jsdelivr.net/gh/xwll723/venera-configs@main/bzmgcn.js'
+    url = 'https://ghproxy.xwll723825.workers.dev/venera-configs/bzmgcn.js?k=rSzL3tDKzIubvCOrXewmhlTuw4nC'
 
     // ------------------------------------------------------------ 站點 / 域名
 

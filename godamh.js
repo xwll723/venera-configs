@@ -112,10 +112,9 @@ function decodeChapterImages(input) {
 class GodamhSource extends ComicSource {
     name = 'G站漫畫'
     key = 'godamh'
-    version = '1.0.0'
+    version = '1.0.1'
     minAppVersion = '1.0.0'
-    // 换成自己的仓库地址
-    url = 'https://cdn.jsdelivr.net/gh/xwll723/venera-configs@main/godamh.js'
+    url = 'https://ghproxy.xwll723825.workers.dev/venera-configs/godamh.js?k=rSzL3tDKzIubvCOrXewmhlTuw4nC'
 
     /* ------------------------------------------------------------ 基础 */
 
@@ -155,7 +154,10 @@ class GodamhSource extends ComicSource {
      * 图片路径形如 /scomic/<slug>/0/<code>/1.webp，slug 就是漫画 slug。
      */
     static filterBadImages(images, slug) {
-        const id = String(slug == null ? '' : slug).replace(/^\/+/, '').trim()
+        let id = String(slug == null ? '' : slug).replace(/^https?:\/\/[^/]+/i, '').split(/[?#]/)[0].replace(/\/+$/, '').trim()
+        const mangaPrefix = id.indexOf('/manga/')
+        if (mangaPrefix >= 0) id = id.slice(mangaPrefix + 7)
+        else id = id.replace(/^\/+/, '').replace(/^manga\//, '')
         if (!id) return images
         const out = []
         for (const u of images) {

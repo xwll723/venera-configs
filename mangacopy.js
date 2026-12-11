@@ -4,11 +4,11 @@ class MangacopySource extends ComicSource {
 
     key = "mangacopy"
 
-    version = "1.0.0"
+    version = "1.0.1"
 
     minAppVersion = "1.0.0"
 
-    url = 'https://cdn.jsdelivr.net/gh/xwll723/venera-configs@main/mangacopy.js'
+    url = 'https://ghproxy.xwll723825.workers.dev/venera-configs/mangacopy.js?k=rSzL3tDKzIubvCOrXewmhlTuw4nC'
 
     /// 站点 API 域名候选（按顺序试，成功即记住）。
     /// api.copy4000.com / api.mangacopy.com / api.copy-manga.com / api.copy2000.online 实测均可用，

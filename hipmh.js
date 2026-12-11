@@ -33,10 +33,9 @@ const IMG_DST_ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz01
 class HipmhSource extends ComicSource {
     name = '嬉皮漫畫'
     key = 'hipmh'
-    version = '1.0.0'
+    version = '1.0.1'
     minAppVersion = '1.0.0'
-    // 换成你自己的仓库地址
-    url = 'https://cdn.jsdelivr.net/gh/xwll723/venera-configs@main/hipmh.js'
+    url = 'https://ghproxy.xwll723825.workers.dev/venera-configs/hipmh.js?k=rSzL3tDKzIubvCOrXewmhlTuw4nC'
 
     // ---------------------------------------------------------------- 基础
 
@@ -763,7 +762,8 @@ class HipmhSource extends ComicSource {
              * 站点数据损坏时，个别章节会只给 1-2 张图且全部 404。
              * 正常章节不会这么少，所以只在图数 <= 2 时抽查一次，成本很低。
              */
-            let urls = list.map(p => this.fullImageByKey(p, key))
+            const imageKey = this.imgKeys(line)[key] || key
+            let urls = list.map(p => this.fullImageByKey(p, imageKey))
             if (urls.length && urls.length <= 2) {
                 const alive = []
                 for (const u of urls) {
